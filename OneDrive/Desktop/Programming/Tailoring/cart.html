@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart | Elegant Stiches</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="logo-mark">ES</span><span>Elegant Stiches</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="signin.html">Sign In</a>
+      
+      
+      
+      
+      <a href="cart.html">Cart</a>
+      <a class="drawer-open" href="#site-drawer">Menu</a>
+    </nav>
+  </header>
+  <aside class="drawer" id="site-drawer" aria-label="More navigation links">
+    <a class="drawer-backdrop" href="#" aria-label="Close menu"></a>
+    <div class="drawer-panel">
+      <div class="drawer-heading"><h2>Explore</h2><a class="drawer-close" href="#" aria-label="Close menu">X</a></div>
+      <nav class="drawer-links">
+        <a href="traditional-african-wears.html">Traditional/African Wears <span>Shop</span></a>
+        <a href="english-western-wears.html">English/Western Wears <span>Shop</span></a>
+        <a href="other-categories.html">Other Categories <span>Shop</span></a>
+        <a href="about.html">About Us <span>Studio</span></a>
+        <a href="contact.html">Contact Us <span>Reach us</span></a>
+        <a href="help.html">Help <span>Support</span></a>
+        <a href="booking.html">Book Appointment <span>Visit</span></a>
+        <a href="cart.html">Cart <span>Checkout</span></a>
+        <a href="checkout.html">Checkout <span>Payment</span></a>
+      </nav>
+    </div>
+  </aside>
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Your selection</p>
+      <h1>Cart</h1>
+      <p>Review selected styles, update quantities, and continue to appointment booking or checkout.</p>
+    </section>
+    <section class="content-section cart-layout">
+      <div class="cart-items">
+        <div class="cart-toolbar">
+          <label><input type="checkbox"> Select all products</label>
+          <a class="button secondary" href="cart.html">Remove Selected</a>
+        </div>
+        <article class="cart-row">
+          <label class="select-item"><input type="checkbox"> Select</label>
+          <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?auto=format&fit=crop&w=500&q=80" alt="Ankara outfit">
+          <div>
+            <h2>Premium Ankara</h2>
+            <p>Detailed Ankara look for ceremonies and parties.</p>
+            <strong class="price">NGN 42,000</strong>
+          </div>
+          <label class="quantity-control">Quantity <input type="number" min="1" value="1"></label>
+        </article>
+        <article class="cart-row">
+          <label class="select-item"><input type="checkbox"> Select</label>
+          <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=500&q=80" alt="Blazer outfit">
+          <div>
+            <h2>Classic Blazer</h2>
+            <p>Versatile blazer with simple finishing.</p>
+            <strong class="price">NGN 65,000</strong>
+          </div>
+          <label class="quantity-control">Quantity <input type="number" min="1" value="1"></label>
+        </article>
+        <article class="cart-row">
+          <label class="select-item"><input type="checkbox"> Select</label>
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=500&q=80" alt="Bridal wear">
+          <div>
+            <h2>Classic Bridal Wear</h2>
+            <p>Simple bridal piece with graceful finish.</p>
+            <strong class="price">NGN 150,000</strong>
+          </div>
+          <label class="quantity-control">Quantity <input type="number" min="1" value="1"></label>
+        </article>
+        <p class="cart-note">This is a static HTML cart preview. The remove button shows the intended cart action; a live site would connect it to checkout/cart logic.</p>
+      </div>
+      <aside class="cart-summary">
+        <h2>Order Summary</h2>
+        <div class="summary-line"><span>Subtotal</span><strong>NGN 257,000</strong></div>
+        <div class="summary-line"><span>Fitting deposit</span><strong>NGN 25,000</strong></div>
+        <div class="summary-line"><span>Estimated total</span><strong>NGN 282,000</strong></div>
+        <div class="summary-line total"><span>Due today</span><strong>NGN 25,000</strong></div>
+        <div class="checkout-actions">
+          <a class="button primary" href="checkout.html">Proceed To Checkout</a>
+          <a class="button secondary" href="booking.html">Book A Fitting</a>
+          <a class="button secondary" href="shop.html">Continue Shopping</a>
+        </div>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div><strong>Elegant Stiches</strong><p>Custom tailoring, ready-to-wear pieces, fittings, and made-to-order fashion in Nigeria.</p></div>
+    <div class="footer-links"><a href="shop.html">Shop</a></div>
+  </footer>
+</body>
+</html>

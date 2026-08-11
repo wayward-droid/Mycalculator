@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Elegant Stiches</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="logo-mark">ES</span><span>Elegant Stiches</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="signin.html">Sign In</a>
+      
+      
+      
+      <a href="cart.html">Cart</a>
+      <a class="drawer-open" href="#site-drawer">Menu</a>
+    </nav>
+  </header>
+  <aside class="drawer" id="site-drawer" aria-label="More navigation links"><a class="drawer-backdrop" href="#" aria-label="Close menu"></a><div class="drawer-panel"><div class="drawer-heading"><h2>Explore</h2><a class="drawer-close" href="#" aria-label="Close menu">X</a></div><nav class="drawer-links"><a href="traditional-african-wears.html">Traditional/African Wears <span>Shop</span></a><a href="english-western-wears.html">English/Western Wears <span>Shop</span></a><a href="other-categories.html">Other Categories <span>Shop</span></a><a href="about.html">About Us <span>Studio</span></a><a href="contact.html">Contact Us <span>Reach us</span></a><a href="help.html">Help <span>Support</span></a><a href="booking.html">Book Appointment <span>Visit</span></a><a href="cart.html">Cart <span>Checkout</span></a></nav></div></aside>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Tailored fashion studio</p>
+        <h1>Elegant Stiches</h1>
+        <p>Beautiful custom clothing, ready-to-wear fashion, and appointment-based fittings for people who want every stitch to feel intentional.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="booking.html">Book Appointment</a>
+          <a class="button secondary" href="shop.html">Shop Collections</a>
+        </div>
+      </div>
+    </section>
+    <section class="trust-strip" aria-label="Studio highlights">
+      <div><strong>Made to fit</strong><span>Measurements, alterations, and clean finishing for every order.</span></div>
+      <div><strong>36+ styles</strong><span>Traditional, western, uniforms, bridal, party, and casual categories.</span></div>
+      <div><strong>Easy booking</strong><span>Reserve a consultation, fitting, or pickup appointment online.</span></div>
+      <div><strong>Naira prices</strong><span>Every product page shows clear sample prices before you book.</span></div>
+    </section>
+    <section class="content-section">
+      <p class="eyebrow">Featured styles</p>
+      <h2>Shop by what you need next</h2>
+      <div class="card-grid">
+        <article class="feature-card">
+          <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?auto=format&fit=crop&w=900&q=80" alt="Traditional Elegance">
+          <div>
+            <h3>Traditional Elegance</h3>
+            <p>Explore carefully tailored native outfits, from Ankara and Aso Oke to Agbada and Senator wear.</p>
+            <a class="read-more" href="shop.html">Read More</a>
+          </div>
+        </article>
+        <article class="feature-card">
+          <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80" alt="Modern Ready Looks">
+          <div>
+            <h3>Modern Ready Looks</h3>
+            <p>Shop refined western pieces for office days, dinners, casual outings, and polished everyday wear.</p>
+            <a class="read-more" href="shop.html">Read More</a>
+          </div>
+        </article>
+        <article class="feature-card">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80" alt="Made For Moments">
+          <div>
+            <h3>Made For Moments</h3>
+            <p>Order uniforms, bridal pieces, party wear, sportswear, and other special-purpose clothing.</p>
+            <a class="read-more" href="shop.html">Read More</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="content-section process-band">
+      <div>
+        <p class="eyebrow">How it works</p>
+        <h2>From idea to final fitting</h2>
+        <p>Elegant Stiches keeps the ordering process simple, personal, and transparent so customers know exactly what happens next.</p>
+      </div>
+      <div class="process-steps">
+        <article><b>1</b><div><h3>Choose a style</h3><p>Browse the shop sections and product samples to decide what you want made.</p></div></article>
+        <article><b>2</b><div><h3>Book an appointment</h3><p>Send your preferred date, measurements, fabric ideas, and event details.</p></div></article>
+        <article><b>3</b><div><h3>Fit and finish</h3><p>We confirm the design, tailor the garment, adjust the fit, and prepare pickup.</p></div></article>
+      </div>
+    </section>
+    <section class="booking-panel" id="book-appointment">
+      <div>
+        <p class="eyebrow">Appointment</p>
+        <h2>Book a fitting or style consultation</h2>
+        <p>Choose your preferred date and tell us what you want made. We will confirm availability and next steps.</p>
+      </div>
+      <form class="booking-form">
+        <label>Full Name <input type="text" name="name" placeholder="Your full name"></label>
+        <label>Email Address <input type="email" name="email" placeholder="you@example.com"></label>
+        <label>Phone Number <input type="tel" name="phone" placeholder="+234"></label>
+        <label>Preferred Date <input type="date" name="date"></label>
+        <label>Service Needed
+          <select name="service">
+            <option>Traditional/African wear</option>
+            <option>English/Western wear</option>
+            <option>Uniform or special category</option>
+            <option>Alteration or consultation</option>
+          </select>
+        </label>
+        <label>Message <textarea name="message" placeholder="Tell us about your fabric, style, size, or event"></textarea></label>
+        <button type="submit">Submit Booking</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div><strong>Elegant Stiches</strong><p>Custom tailoring, ready-to-wear pieces, fittings, and made-to-order fashion in Nigeria.</p></div>
+    <div class="footer-links"><a href="shop.html">Shop</a><a href="cart.html">Cart</a><a class="drawer-open" href="#site-drawer">Menu</a></div>
+  </footer>
+</body>
+</html>
