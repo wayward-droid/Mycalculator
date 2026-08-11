@@ -1,0 +1,65 @@
+.calculator {
+  background: #e8e8e8;
+  border-radius: 12px;
+  padding: 16px;
+  max-width: 300px;
+  margin: 0 auto;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.calc-screen {
+  background: #ffffff;
+  border: 1px solid #d0d0d0;
+  border-radius: 8px;
+  padding: 16px 12px;
+  text-align: right;
+  margin-bottom: 12px;
+}
+
+#calc-display {
+  font-size: 32px;
+  font-weight: 500;
+  color: #111111;
+  word-break: break-all;
+}
+
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.calc-btn {
+  height: 52px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: 1px solid #d0d0d0;
+  background: #ffffff;
+  color: #111111;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+
+.calc-btn:hover {
+  background: #f2f2f2;
+}
+
+.calc-btn:active {
+  transform: scale(0.97);
+}
+
+.calc-wide {
+  grid-column: span 2;
+}
+
+.calc-op,
+.calc-clear {
+  background: #e6f1fb;
+  color: #0c447c;
+  border-color: #85b7eb;
+}
+
+.calc-op:hover,
+.calc-clear:hover {
+  background: #d3e6f8;
+}

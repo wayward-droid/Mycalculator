@@ -1,0 +1,95 @@
+body {
+  font-family: Arial;
+  background-color: #121212;
+  text-align: center;
+}
+
+/* The todo box becomes taller by itself as tasks are added */
+.todo-box {
+  width: 420px;
+  max-width: 90%;
+  margin: 60px auto;
+  padding: 25px;
+  background-color: #1f1f1f;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px #000000;
+}
+
+h1 {
+  color: #ffffff;
+}
+
+.add-area {
+  display: flex;
+  gap: 8px;
+}
+
+#task {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #555555;
+  border-radius: 6px;
+  background-color: #2d2d2d;
+  color: white;
+  font-size: 16px;
+}
+
+#task::placeholder {
+  color: #aaaaaa;
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+ul {
+  padding: 0;
+}
+
+/* One task */
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  padding: 12px;
+  background-color: #2d2d2d;
+  border-radius: 8px;
+  list-style: none;
+  text-align: left;
+  color: white;
+}
+
+/* Changes the task when it is finished */
+.done {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+/* The green Completed message */
+.completed {
+  color: #4ade80;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* The red Remove button */
+.remove-button {
+  margin-left: auto;
+  padding: 7px 10px;
+  background-color: #ef4444;
+  font-size: 13px;
+}
+
+.remove-button:hover {
+  background-color: #dc2626;
+}
