@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo Explorer — API Practice</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="app">
+        <p class="eyebrow">JavaScript practice project</p>
+        <h1>Todo Explorer</h1>
+        <p class="intro">
+            Enter a number from 1 to 200. The app requests that todo from a public API.
+        </p>
+
+        <form id="todo-form">
+            <label for="todo-id">Todo ID</label>
+            <div class="controls">
+                <input id="todo-id" name="todo-id" type="number" min="1" max="200" value="1" required />
+                <button id="load-button" type="submit">Load todo</button>
+            </div>
+        </form>
+
+        <section class="panel" aria-live="polite">
+            <p class="panel-label">Request status</p>
+            <p id="status">Waiting for you to request a todo.</p>
+        </section>
+
+        <section id="todo-card" class="todo-card" hidden>
+            <p class="panel-label">API response</p>
+            <h2 id="todo-title"></h2>
+            <dl>
+                <div>
+                    <dt>ID</dt>
+                    <dd id="todo-number"></dd>
+                </div>
+                <div>
+                    <dt>User ID</dt>
+                    <dd id="todo-user"></dd>
+                </div>
+                <div>
+                    <dt>Completed</dt>
+                    <dd id="todo-completed"></dd>
+                </div>
+            </dl>
+        </section>
+
+        <section class="lesson">
+            <h2>What the code is doing</h2>
+            <ol>
+                <li>You submit the form.</li>
+                <li><code>fetch()</code> sends an HTTP request and gives back a Promise.</li>
+                <li>The first <code>await</code> waits for the HTTP response.</li>
+                <li>The second <code>await</code> turns its JSON body into a JavaScript object.</li>
+                <li>The page displays properties from that object.</li>
+            </ol>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>
